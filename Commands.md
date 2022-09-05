@@ -145,15 +145,13 @@ This should be set in the format: `XsXmXhXdXw`, e.g. `3w` for 3 weeks, or `1h5m`
 * `-ooc`: Mutes OOC chat.
 * `-m`: Mutes changing music.
 * `-j`: Mutes judge controls.
-* `-d duration`: Sets the duration of the mute. If this is not set, the mute will not expire.
-This should be set in the format: `XsXmXh`, e.g. `3s` for 3 seconds, or `1h5m` for 1 hour and 5 minutes
+* `-d duration`: Sets the duration of the mute in seconds.
 * `-r reason`: Sends a reason for the mute.
 
 `/parrot [-d duration] [-r reason] <uid1>,<uid2>...` - Turns user(s) into a parrot.<br>
 **Permissions:** `MUTE`<br>
 **Arguments:**
-* `-d duration`: Sets the duration of the mute. If this is not set, the mute will not expire.
-This should be set in the format: `XsXmXh`, e.g. `3s` for 3 seconds, or `1h5m` for 1 hour and 5 minutes
+* `-d duration`: Sets the duration of the mute in seconds.
 * `-r reason`: Sends a reason for the mute.
 
 `/unban <id1>,<id2>...` - Nullifies ban(s).<br>
