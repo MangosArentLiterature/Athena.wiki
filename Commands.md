@@ -2,7 +2,7 @@
 `/about` - Prints Athena version information.<br>
 **Permissions:** `NONE`
 
-`/global <message>` - Sends a message to all clients across all areas.<br>
+`/global <message>` - Sends a global message.<br>
 **Permissions:** `NONE`
 
 `/motd` - Sends the server's message of the day (MoTD).<br>
